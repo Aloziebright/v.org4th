@@ -1,0 +1,48 @@
+            
+            <!DOCTYPE html>
+            <html lang="en">
+            <head>
+            <meta charset="UTF-8">
+            <meta name="viewport" content="width=device-width, initial-scale=1.0">
+            <title>code generator</title>
+            </head>
+            <body>
+                <!-- Product Verification Code Generator -->
+            <div id="generator-section" style="display: none;">
+                <h2 class="section-title">Product Verification Code Generator</h2>
+                
+                <div class="generator-container">
+                    <div class="form-group">
+                        <label class="form-label" for="code-count">Number of Codes to Generate (Max: 10)</label>
+                        <input type="number" id="code-count" class="form-input" min="1" max="10" value="1">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label class="form-label" for="prefix">Product Prefix</label>
+                        <input type="text" id="prefix" class="form-input" placeholder="e.g., Mark's Chocolate Drinks">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label class="form-label" for="message">Verification Message</label>
+                        <textarea id="message" class="form-input" rows="3" placeholder="e.g., This product is directly from Mark's Chocolate Drinks"></textarea>
+                    </div>
+                    
+                    <button type="button" class="generate-btn">Generate Product Verification Code</button>
+                    
+                    <div class="generated-code">
+                        <p class="code-value" id="generated-code-value"></p>
+                        <button type="button" class="copy-code-btn">Copy Code</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+                            <script src="v.js"></script>
+
+            </body>
+
+            </html>
+            
+            
+            
+            

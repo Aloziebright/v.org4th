@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Verification | v.com</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="v.css">
+    <link rel="stylesheet" href="footer.css">
+</head>
+<body>
+    <!-- Header Section -->
+    <header>
+        <div class="container">
+            <nav class="main-nav">
+                <div class="logo">
+                    <i class="fas fa-shield-check"></i>
+                    <span>chetta.com</span>
+                </div>
+                
+                <div class="verification-form">
+                    <input type="text" class="verification-input" placeholder="Verify Product Here">
+                    <button type="button" class="verify-btn">Verify</button>
+                </div>
+                
+                <div class="hamburger-menu">
+                    <button type="button" class="hamburger-btn">
+                        <i class="fas fa-bars"></i>
+                    </button>
+                    <div class="hamburger-content">
+                        <a href="#" class="menu-item">Home</a>
+                        <a href="#" class="menu-item">Products</a>
+                        <a href="#" class="menu-item">About Us</a>
+                        <a href="#" class="menu-item">Contact</a>
+                        <a href="#" class="menu-item">Support</a>
+                        <a href="#" class="menu-item">FAQ</a>
+                        <a href="#" class="menu-item">Blog</a>
+                        <a href="code-generator.html" class="menu-item">Code Generator</a>
+                    </div>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Secondary Navigation -->
+    <div class="secondary-nav">
+        <div class="container">
+            <div class="info-bar">
+                <div class="info-item">
+                    <i class="far fa-calendar"></i>
+                    <span id="current-date">Loading date...</span>
+                    <button type="button" class="copy-btn" data-text="date">
+                        <i class="far fa-copy"></i>
+                    </button>
+                </div>
+                <div class="info-item">
+                    <i class="far fa-clock"></i>
+                    <span id="current-time">Loading time...</span>
+                    <button type="button" class="copy-btn" data-text="time">
+                        <i class="far fa-copy"></i>
+                    </button>
+                </div>
+                <div class="info-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <span id="user-location">Detecting location...</span>
+                    <button type="button" class="copy-btn" data-text="location">
+                        <i class="far fa-copy"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <div class="container">
+            <!-- <h2 class="section-title">Featured Products</h2> -->
+            
+            <div class="ad-container">
+                <div class="ad-box">
+                    <div class="ad-image">
+                        <i class="fas fa-mobile-alt fa-3x"></i>
+                    </div>
+                    <div class="ad-content">
+                        <h3 class="ad-title">Smartphone X1</h3>
+                        <p class="ad-description">Latest model with advanced features and security.</p>
+                    </div>
+                </div>
+                
+                <div class="ad-box">
+                    <div class="ad-image">
+                        <i class="fas fa-laptop fa-3x"></i>
+                    </div>
+                    <div class="ad-content">
+                        <h3 class="ad-title">UltraBook Pro</h3>
+                        <p class="ad-description">Powerful laptop for professionals and creators.</p>
+                    </div>
+                </div>
+                
+                <div class="ad-box">
+                    <div class="ad-image">
+                        <i class="fas fa-headphones fa-3x"></i>
+                    </div>
+                    <div class="ad-content">
+                        <h3 class="ad-title">AudioMax 500</h3>
+                        <p class="ad-description">Premium sound quality with noise cancellation.</p>
+                    </div>
+                </div>
+                
+                <div class="ad-box">
+                    <div class="ad-image">
+                        <i class="fas fa-tablet-alt fa-3x"></i>
+                    </div>
+                    <div class="ad-content">
+                        <h3 class="ad-title">Tablet Plus</h3>
+                        <p class="ad-description">Versatile tablet for work and entertainment.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Product Verification Code Generator -->
+            <!-- <div id="generator-section" style="display: none;">
+                <h2 class="section-title">Product Verification Code Generator</h2>
+                
+                <div class="generator-container">
+                    <div class="form-group">
+                        <label class="form-label" for="code-count">Number of Codes to Generate (Max: 10)</label>
+                        <input type="number" id="code-count" class="form-input" min="1" max="10" value="1">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label class="form-label" for="prefix">Product Prefix</label>
+                        <input type="text" id="prefix" class="form-input" placeholder="e.g., Mark's Chocolate Drinks">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label class="form-label" for="message">Verification Message</label>
+                        <textarea id="message" class="form-input" rows="3" placeholder="e.g., This product is directly from Mark's Chocolate Drinks"></textarea>
+                    </div>
+                    
+                    <button type="button" class="generate-btn">Generate Product Verification Code</button>
+                    
+                    <div class="generated-code">
+                        <p class="code-value" id="generated-code-value"></p>
+                        <button type="button" class="copy-code-btn">Copy Code</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main> -->
+
+
+
+    <!-- Camera Modal -->
+    <div class="camera-modal">
+        <div class="camera-container">
+            <button type="button" class="close-camera">
+                <i class="fas fa-times"></i>
+            </button>
+            <h3>Scan Product Code</h3>
+            <div class="camera-preview">
+                <i class="fas fa-camera fa-3x"></i>
+            </div>
+            <div class="camera-controls">
+                <button type="button" class="camera-btn capture-btn">Capture Code</button>
+                <button type="button" class="camera-btn cancel-btn">Cancel</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Alert Messages -->
+    <div class="alert alert-success">
+        <i class="fas fa-check-circle alert-icon"></i>
+        <div class="alert-message">
+            <strong>Success!</strong> Product verified successfully.
+        </div>
+    </div>
+
+    <div class="alert alert-error">
+        <i class="fas fa-exclamation-circle alert-icon"></i>
+        <div class="alert-message">
+            <strong>Error!</strong> Product code not found or already used.
+        </div>
+    </div>
+
+    <!-- Footer -->
+
+
+  <footer class="verifi-footer" role="contentinfo" aria-label="Site footer">
+    <!-- thin divider -->
+    <hr class="footer-divider" aria-hidden="true" />
+
+    <div class="footer-grid">
+      <!-- LEFT: © 2026 Verifi Technologies Ltd. All Rights Reserved. -->
+      <div class="footer-left">
+        <div class="footer-copy">
+          <span>© 2026 Verifi Technologies Ltd.</span>
+          <small>All Rights Reserved.</small>
+        </div>
+
+      </div>
+
+      <!-- CENTER: Made with ❤️ for trusted commerce. -->
+      <div class="footer-center">
+        <span class="heart-text card-elevate">
+          <i class="fas fa-heart" aria-hidden="true"></i> Made with ❤️ for trusted commerce.
+        </span>
+      </div>
+
+      <!-- RIGHT: desktop links + newsletter + theme switch -->
+      <div class="footer-right">
+        <!-- desktop link list (hidden on mobile) -->
+        <ul class="footer-links desktop-links" aria-label="Footer navigation">
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Terms of Service</a></li>
+          <li><a href="#">Cookies</a></li>
+          <li><a href="#">Security</a></li>
+          <li><a href="#">Accessibility</a></li>
+          <li><a href="#">Status</a></li>
+          <li><a href="#">Sitemap</a></li>
+        </ul>
+
+        <!-- newsletter (focus animation) -->
+        <div class="newsletter-wrap" role="search">
+          <label for="newsletterInput" class="sr-only">Subscribe to newsletter</label>
+          <input type="email" id="newsletterInput" placeholder="Your email" aria-label="Email address" />
+          <button type="button" class="btn-glow" aria-label="Subscribe">
+            <i class="fas fa-paper-plane" aria-hidden="true"></i> Subscribe
+          </button>
+        </div>
+
+        <!-- theme switch -->
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">
+          <i class="fas fa-moon" aria-hidden="true"></i> <span>Theme</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- MOBILE ACCORDION (hidden on desktop) + social icons -->
+    <div class="mobile-accordion">
+      <div class="accordion-item">
+        <button class="accordion-header" aria-expanded="false" aria-controls="accordionContent">
+          <span>Navigation</span>
+          <i class="fas fa-chevron-down" aria-hidden="true"></i>
+        </button>
+        <div class="accordion-content" id="accordionContent">
+          <ul>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Terms of Service</a></li>
+            <li><a href="#">Cookies</a></li>
+            <li><a href="#">Security</a></li>
+            <li><a href="#">Accessibility</a></li>
+            <li><a href="#">Status</a></li>
+            <li><a href="#">Sitemap</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- social icons (centered on mobile) -->
+      <div class="social-mobile">
+        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+        <a href="#" aria-label="GitHub"><i class="fab fa-github"></i></a>
+        <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+      </div>
+    </div>
+
+    <div style="text-align:center; margin-top:1.2rem; font-size:0.7rem; color:var(--text-muted); opacity:0.6;">
+      <span>Verifi — digital identity for trusted commerce</span>
+    </div>
+  </footer>
+
+  <!-- Sub Footer -->
+<div class="sub-footer">
+    <div class="sub-footer-container">
+        <div class="sub-footer-brand">
+            <div class="sub-footer-logo">
+                <svg width="24" height="24" viewBox="0 0 32 32" fill="none">
+                    <rect x="2" y="2" width="28" height="28" rx="8" fill="url(#subGrad)" />
+                    <path d="M10 16L14 20L22 12" stroke="white" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+                    <defs>
+                        <linearGradient id="subGrad" x1="0" y1="0" x2="32" y2="32">
+                            <stop offset="0%" stop-color="#667eea" />
+                            <stop offset="100%" stop-color="#764ba2" />
+                        </linearGradient>
+                    </defs>
+                </svg>
+                <span class="sub-footer-brand-text">verify.com</span>
+            </div>
+            <p class="sub-footer-motto">Every product has a digital identity.</p>
+        </div>
+        
+        <div class="sub-footer-info">
+            <div class="sub-footer-links">
+                <a href="#privacy">Privacy</a>
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#contact">Contact</a>
+                <a href="#login">Login</a>
+            </div>
+            <div class="sub-footer-meta">
+                <span>© 2024 verify.com</span>
+                <span>·</span>
+                <span>v2.0.1</span>
+                <span>·</span>
+                <span>🌍 Global</span>
+                <span>·</span>
+                <span class="sub-footer-badge">
+                    <span class="badge-dot"></span>
+                    All systems operational
+                </span>
+            </div>
+        </div>
+        
+        <div class="sub-footer-social">
+            <a href="#" aria-label="Twitter" class="social-link">🐦</a>
+            <a href="#" aria-label="LinkedIn" class="social-link">💼</a>
+            <a href="#" aria-label="GitHub" class="social-link">🐙</a>
+            <a href="#" aria-label="YouTube" class="social-link">▶️</a>
+        </div>
+    </div>
+</div>
+
+
+    <!-- <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/js/all.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/moment.js/2.29.4/moment.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/moment-timezone/0.5.43/moment-timezone-with-data.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/clipboard.js/2.0.11/clipboard.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-lazyload/17.8.3/lazyload.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/EasePack.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/MotionPathPlugin.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/TextPlugin.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/SplitText.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/InertiaPlugin.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/CSSRulePlugin.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/PixiPlugin.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/pixi.js/7.2.4/pixi.min.js"></script>
+     -->
+  <script src="footer.js"></script>
+    <script src="v.js"></script>
+</body>
+</html>
